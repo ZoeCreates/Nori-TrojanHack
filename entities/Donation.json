@@ -1,0 +1,61 @@
+{
+    "name": "Donation",
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "quantity": {
+              "type": "number"
+            },
+            "unit": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "food_center_name": {
+        "type": "string"
+      },
+      "food_center_id": {
+        "type": "string"
+      },
+      "donation_date": {
+        "type": "string",
+        "format": "date"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "scheduled",
+          "in_transit",
+          "delivered",
+          "verified",
+          "cancelled"
+        ],
+        "default": "scheduled"
+      },
+      "points_earned": {
+        "type": "number"
+      },
+      "is_self_delivered": {
+        "type": "boolean",
+        "default": false
+      },
+      "verification_photo_url": {
+        "type": "string"
+      },
+      "notes": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "items",
+      "food_center_name"
+    ]
+  }

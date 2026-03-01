@@ -1,0 +1,57 @@
+{
+    "name": "Meal",
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "meal_type": {
+        "type": "string",
+        "enum": [
+          "breakfast",
+          "lunch",
+          "dinner",
+          "snack"
+        ]
+      },
+      "date": {
+        "type": "string",
+        "format": "date"
+      },
+      "ingredients": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "calories": {
+        "type": "number"
+      },
+      "image_url": {
+        "type": "string"
+      },
+      "is_homemade": {
+        "type": "boolean",
+        "default": true
+      },
+      "wellness_points_earned": {
+        "type": "number",
+        "default": 0
+      },
+      "used_pantry_items": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "IDs of pantry items used"
+      },
+      "notes": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "meal_type",
+      "date"
+    ]
+  }

@@ -1,0 +1,27 @@
+{
+    "name": "Household",
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "invite_code": {
+        "type": "string"
+      },
+      "members": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "List of member emails"
+      },
+      "admin_email": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "invite_code",
+      "admin_email"
+    ]
+  }

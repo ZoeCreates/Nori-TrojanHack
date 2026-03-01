@@ -1,0 +1,46 @@
+{
+    "name": "Notification",
+    "type": "object",
+    "properties": {
+      "user_email": {
+        "type": "string"
+      },
+      "type": {
+        "type": "string",
+        "enum": [
+          "expiry_warning",
+          "expiry_urgent",
+          "points_earned",
+          "exchange_request",
+          "exchange_completed",
+          "donation_verified",
+          "tier_upgrade",
+          "streak",
+          "community",
+          "recommendation"
+        ]
+      },
+      "title": {
+        "type": "string"
+      },
+      "message": {
+        "type": "string"
+      },
+      "is_read": {
+        "type": "boolean",
+        "default": false
+      },
+      "action_url": {
+        "type": "string"
+      },
+      "reference_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "user_email",
+      "type",
+      "title",
+      "message"
+    ]
+  }

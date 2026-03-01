@@ -1,0 +1,97 @@
+{
+    "name": "UserProfile",
+    "type": "object",
+    "properties": {
+      "user_email": {
+        "type": "string"
+      },
+      "display_name": {
+        "type": "string"
+      },
+      "avatar_url": {
+        "type": "string"
+      },
+      "bio": {
+        "type": "string"
+      },
+      "green_points": {
+        "type": "number",
+        "default": 0
+      },
+      "wellness_points": {
+        "type": "number",
+        "default": 0
+      },
+      "lifetime_green_points": {
+        "type": "number",
+        "default": 0
+      },
+      "lifetime_wellness_points": {
+        "type": "number",
+        "default": 0
+      },
+      "tier": {
+        "type": "string",
+        "enum": [
+          "bronze",
+          "silver",
+          "gold",
+          "platinum",
+          "diamond"
+        ],
+        "default": "bronze"
+      },
+      "weekly_points_earned": {
+        "type": "number",
+        "default": 0
+      },
+      "weekly_reset_date": {
+        "type": "string",
+        "format": "date"
+      },
+      "exchanges_this_week": {
+        "type": "number",
+        "default": 0
+      },
+      "meals_logged_today": {
+        "type": "number",
+        "default": 0
+      },
+      "household_id": {
+        "type": "string"
+      },
+      "dietary_preferences": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "daily_calorie_goal": {
+        "type": "number",
+        "default": 2000
+      },
+      "streak_days": {
+        "type": "number",
+        "default": 0
+      },
+      "items_saved_from_waste": {
+        "type": "number",
+        "default": 0
+      },
+      "items_donated": {
+        "type": "number",
+        "default": 0
+      },
+      "followers_count": {
+        "type": "number",
+        "default": 0
+      },
+      "following_count": {
+        "type": "number",
+        "default": 0
+      }
+    },
+    "required": [
+      "user_email"
+    ]
+  }

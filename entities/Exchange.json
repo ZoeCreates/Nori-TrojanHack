@@ -1,0 +1,79 @@
+{
+    "name": "Exchange",
+    "type": "object",
+    "properties": {
+      "item_name": {
+        "type": "string"
+      },
+      "item_description": {
+        "type": "string"
+      },
+      "item_image_url": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "produce",
+          "dairy",
+          "meat",
+          "seafood",
+          "grains",
+          "canned",
+          "frozen",
+          "snacks",
+          "beverages",
+          "condiments",
+          "bakery",
+          "other"
+        ]
+      },
+      "quantity": {
+        "type": "number"
+      },
+      "unit": {
+        "type": "string"
+      },
+      "expiry_date": {
+        "type": "string",
+        "format": "date"
+      },
+      "points_value": {
+        "type": "number"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "available",
+          "pending",
+          "completed",
+          "cancelled",
+          "expired"
+        ],
+        "default": "available"
+      },
+      "offered_by": {
+        "type": "string"
+      },
+      "offered_by_name": {
+        "type": "string"
+      },
+      "claimed_by": {
+        "type": "string"
+      },
+      "claimed_by_name": {
+        "type": "string"
+      },
+      "location": {
+        "type": "string"
+      },
+      "pickup_instructions": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "item_name",
+      "category",
+      "points_value"
+    ]
+  }

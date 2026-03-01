@@ -1,0 +1,87 @@
+{
+    "name": "PantryItem",
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Name of the food item"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "produce",
+          "dairy",
+          "meat",
+          "seafood",
+          "grains",
+          "canned",
+          "frozen",
+          "snacks",
+          "beverages",
+          "condiments",
+          "bakery",
+          "other"
+        ],
+        "description": "Food category"
+      },
+      "quantity": {
+        "type": "number",
+        "description": "Amount/quantity"
+      },
+      "unit": {
+        "type": "string",
+        "enum": [
+          "items",
+          "kg",
+          "g",
+          "L",
+          "ml",
+          "pack",
+          "dozen"
+        ],
+        "default": "items"
+      },
+      "purchase_date": {
+        "type": "string",
+        "format": "date"
+      },
+      "expiry_date": {
+        "type": "string",
+        "format": "date"
+      },
+      "estimated_spoil_date": {
+        "type": "string",
+        "format": "date"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "fresh",
+          "expiring_soon",
+          "expired",
+          "consumed",
+          "donated",
+          "exchanged",
+          "wasted"
+        ],
+        "default": "fresh"
+      },
+      "calories_per_unit": {
+        "type": "number"
+      },
+      "image_url": {
+        "type": "string"
+      },
+      "household_id": {
+        "type": "string",
+        "description": "For shared refrigerator tracking"
+      },
+      "added_by": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "category"
+    ]
+  }

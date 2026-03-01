@@ -1,0 +1,70 @@
+{
+    "name": "Reward",
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "description": {
+        "type": "string"
+      },
+      "image_url": {
+        "type": "string"
+      },
+      "points_cost": {
+        "type": "number"
+      },
+      "points_type": {
+        "type": "string",
+        "enum": [
+          "green",
+          "wellness",
+          "both"
+        ]
+      },
+      "discount_percentage": {
+        "type": "number"
+      },
+      "partner_name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "grocery",
+          "restaurant",
+          "fitness",
+          "wellness",
+          "eco_products",
+          "donation_match"
+        ]
+      },
+      "min_tier_required": {
+        "type": "string",
+        "enum": [
+          "bronze",
+          "silver",
+          "gold",
+          "platinum",
+          "diamond"
+        ],
+        "default": "bronze"
+      },
+      "quantity_available": {
+        "type": "number"
+      },
+      "is_active": {
+        "type": "boolean",
+        "default": true
+      },
+      "valid_until": {
+        "type": "string",
+        "format": "date"
+      }
+    },
+    "required": [
+      "title",
+      "points_cost",
+      "points_type"
+    ]
+  }

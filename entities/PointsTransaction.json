@@ -1,0 +1,49 @@
+{
+    "name": "PointsTransaction",
+    "type": "object",
+    "properties": {
+      "user_email": {
+        "type": "string"
+      },
+      "points_type": {
+        "type": "string",
+        "enum": [
+          "green",
+          "wellness"
+        ]
+      },
+      "amount": {
+        "type": "number"
+      },
+      "action_type": {
+        "type": "string",
+        "enum": [
+          "receipt_scan",
+          "item_consumed",
+          "item_donated",
+          "exchange_given",
+          "exchange_received",
+          "meal_logged",
+          "recipe_shared",
+          "streak_bonus",
+          "tier_bonus",
+          "sustainable_purchase",
+          "delivery_bonus",
+          "referral",
+          "redemption"
+        ]
+      },
+      "description": {
+        "type": "string"
+      },
+      "reference_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "user_email",
+      "points_type",
+      "amount",
+      "action_type"
+    ]
+  }

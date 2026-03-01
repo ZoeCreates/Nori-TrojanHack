@@ -1,0 +1,64 @@
+{
+    "name": "Recipe",
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "description": {
+        "type": "string"
+      },
+      "image_url": {
+        "type": "string"
+      },
+      "ingredients": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "instructions": {
+        "type": "string"
+      },
+      "prep_time_minutes": {
+        "type": "number"
+      },
+      "cook_time_minutes": {
+        "type": "number"
+      },
+      "servings": {
+        "type": "number"
+      },
+      "calories_per_serving": {
+        "type": "number"
+      },
+      "is_leftover_recipe": {
+        "type": "boolean",
+        "default": false
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "likes_count": {
+        "type": "number",
+        "default": 0
+      },
+      "saves_count": {
+        "type": "number",
+        "default": 0
+      },
+      "author_name": {
+        "type": "string"
+      },
+      "author_avatar": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "ingredients"
+    ]
+  }
